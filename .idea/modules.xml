@@ -3,7 +3,6 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/promt.iml" filepath="$PROJECT_DIR$/.idea/promt.iml" />
-      <module fileurl="file://$PROJECT_DIR$/../video_key/.idea/video_key.iml" filepath="$PROJECT_DIR$/../video_key/.idea/video_key.iml" />
     </modules>
   </component>
 </project>
